@@ -1,21 +1,18 @@
-function Skills({ skillList }) {
+import React from "react";
 
+function Skills({ skillList = ["Java", "React", "Spring Boot", "MongoDB"] }) {
   return (
-
-    <section>
-
+    <section className="section">
       <h2>Skills</h2>
-
-      <ul>
+      <ul className="skills-list">
         {skillList.map((skill) => (
-          <li key={skill}>{skill}</li>
+          <li className="skill-tag" key={skill}>
+            {skill}
+          </li>
         ))}
       </ul>
-
     </section>
-
   );
-
 }
 
 export default Skills;

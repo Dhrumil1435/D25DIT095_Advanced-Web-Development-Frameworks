@@ -1,19 +1,12 @@
-function Footer({ email }) {
+import React from "react";
 
+function Footer({ email = "dhrumil@example.com" }) {
   return (
-
-    <footer>
-
-      <hr />
-
-      <p>Email : {email}</p>
-
-      <p>© 2026 Dhrumil Rana</p>
-
+    <footer className="footer">
+      <p>Email: {email}</p>
+      <p>© {new Date().getFullYear()} Dhrumil Rana</p>
     </footer>
-
   );
-
 }
 
 export default Footer;

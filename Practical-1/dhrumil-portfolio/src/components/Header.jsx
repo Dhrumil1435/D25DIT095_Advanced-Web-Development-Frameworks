@@ -1,8 +1,10 @@
-function Header({ name, color }) {
+import React from "react";
+
+function Header({ name = "Dhrumil Rana", color = "darkblue" }) {
   return (
-    <header style={{ backgroundColor: color, padding: "20px", color: "white" }}>
-      <h1>Dhrumil Rana</h1>
-      <p>Welcome to My Portfolio</p>
+    <header className="header-hero" style={{ borderColor: color }}>
+      <h1>{name}</h1>
+      <p className="header-subtitle">Student Portfolio & Full Stack Developer</p>
     </header>
   );
 }
